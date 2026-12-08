@@ -1,5 +1,6 @@
 'use strict';
 var path = require('path');
+var webpack = require('webpack');
 
 // Builds bundle usable inside <script>.
 module.exports = {
@@ -38,6 +39,12 @@ module.exports = {
       }
     ]
   },
+  plugins: [
+    new webpack.BannerPlugin({
+      banner: 'STRML.net | Copyright (C) 2015-2026 Samuel Reed <https://strml.net> | GPL-3.0-or-later with an attribution term, see https://github.com/STRML/strml.net/blob/master/LICENSE',
+      stage: webpack.Compilation.PROCESS_ASSETS_STAGE_REPORT,
+    }),
+  ],
   devServer: {
     static: { directory: __dirname },
     devMiddleware: { publicPath: '/dist' },

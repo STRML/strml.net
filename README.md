@@ -41,6 +41,12 @@ Every push to `master` deploys the site. The `Deploy to GitHub Pages` workflow i
 `.github/workflows/deploy.yml` runs `npm run build` and publishes the static files to
 GitHub Pages.
 
+License
+--------
+
+GPL-3.0-or-later, plus one attribution term (section 7(b)): any published copy must show
+"© 2015-2026 Samuel Reed" with a link to strml.net or this repo. → `LICENSE`
+
 Age of AI edition
 --------
 

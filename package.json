@@ -10,7 +10,7 @@
     "watch": "webpack --progress --watch"
   },
   "author": "Samuel Reed <samuel.trace.reed@gmail.com> (http://strml.net/)",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@babel/core": "^8.0.6",
     "@babel/plugin-transform-runtime": "^8.0.6",
